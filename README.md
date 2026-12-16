@@ -45,39 +45,9 @@ I'm a **full-stack developer** who builds web, mobile and desktop apps, from the
 
 ## 🛠️ Tech Stack
 
-> Taken from the dependencies and languages across my repositories.
-
 <div align="center">
 
-### Languages
-<img src="https://skillicons.dev/icons?i=ts,js,php,py,rust,dart,kotlin,java,html,css&perline=10" alt="Languages" />
-
-### Frontend
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,electron" alt="Frontend" />
-<br/>
-<img src="https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white" alt="Inertia.js" />
-<img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" />
-<img src="https://img.shields.io/badge/Zustand-433E38?style=for-the-badge&logo=react&logoColor=white" alt="Zustand" />
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
-<img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
-
-### Backend
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,python" alt="Backend" />
-<br/>
-<img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white" alt="Sequelize" />
-<img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
-
-### Mobile
-<img src="https://skillicons.dev/icons?i=react,expo,flutter,dart,kotlin,redux,firebase" alt="Mobile" />
-
-### Database
-<img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Database" />
-
-### AI
-<img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
-
-### Tools & Platforms
-<img src="https://skillicons.dev/icons?i=git,github,docker,powershell,postman,figma,vscode" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=ts,js,php,py,rust,react,nextjs,tailwind,nodejs,express,laravel,flutter,electron,postgres,mysql,docker,git&perline=9" alt="Tech stack" />
 
 </div>
 
