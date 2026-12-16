@@ -35,8 +35,6 @@ I'm a **full-stack developer** who builds **web, mobile and desktop apps**, from
 |:---:|:---:|:---:|:---:|
 | <img src="https://skillicons.dev/icons?i=react,laravel,nodejs,express&theme=dark" height="40" /><br/><img src="https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white" /><br/>React · Laravel<br/>Express · Inertia.js | <img src="https://skillicons.dev/icons?i=react,flutter,firebase&theme=dark" height="40" /><br/><img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" /><br/>React Native<br/>Expo · Flutter | <img src="https://skillicons.dev/icons?i=rust,python,electron&theme=dark" height="40" /><br/><br/>Rust · Python<br/>Electron | <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" /><br/><img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" /><br/>Chatbots · Local models<br/>LLM-powered apps |
 
-<br/>Express · Inertia.js | React Native<br/>Expo · Flutter | Rust · Python<br/>Electron | Chatbots · Local models<br/>LLM-powered apps |
-
 <br/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GlensonAnsin&layout=compact&hide_border=true&bg_color=0f2027&title_color=68cdfe&text_color=c9d1d9&card_width=420" alt="Top languages" />
