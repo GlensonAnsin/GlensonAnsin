@@ -82,7 +82,15 @@ I'm a **full-stack developer** who builds **web, mobile and desktop apps**, from
 
 <br/><br/>
 
-<img src="./profile-3d-contrib/profile-gitblock.svg" alt="3D contribution graph" />
+<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GlensonAnsin/GlensonAnsin/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GlensonAnsin/GlensonAnsin/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/GlensonAnsin/GlensonAnsin/output/github-snake-dark.svg" />
+</picture>
 
 
 </div>
