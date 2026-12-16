@@ -18,28 +18,32 @@
 
 ## 👋 About Me
 
-<table>
-<tr>
-<td width="60%" valign="top">
+<div align="center">
 
-I'm a **full-stack developer** who builds web, mobile and desktop apps, from the database up to the pixels.
+I'm a **full-stack developer** who builds **web, mobile and desktop apps**, from the database up to the pixels.
 
-- 🔭 Building **Lumina**, an Express + React + Inertia.js starter kit
-- 🖥️ Shipping desktop tools with **Rust**, **Python** and **Electron**
-- 📱 Making cross-platform mobile apps with **React Native**, **Expo** and **Flutter**
-- 🤖 Experimenting with **AI**: chatbots, local models and LLM-powered apps
-- 🇵🇭 Based in the Philippines
+<br/>
 
-> *"To take ambitious ideas and develop them into existence."*
+<img src="https://img.shields.io/badge/Focus-Full--Stack_Development-68cdfe?style=flat-square&labelColor=0f2027" alt="Focus" />
+<img src="https://img.shields.io/badge/Building-Lumina-9553E9?style=flat-square&labelColor=0f2027" alt="Building" />
+<img src="https://img.shields.io/badge/Exploring-AI_%26_LLM_apps-D97757?style=flat-square&labelColor=0f2027" alt="Exploring" />
+<img src="https://img.shields.io/badge/Based_in-Philippines_%F0%9F%87%B5%F0%9F%87%AD-0038A8?style=flat-square&labelColor=0f2027" alt="Location" />
 
-</td>
-<td width="40%" valign="top" align="center">
+<br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GlensonAnsin&layout=compact&hide_border=true&bg_color=0f2027&title_color=68cdfe&text_color=c9d1d9&card_width=320" alt="Top languages" />
+| 🌐 **Web** | 📱 **Mobile** | 🖥️ **Desktop** | 🤖 **AI** |
+|:---:|:---:|:---:|:---:|
+| React · Laravel<br/>Express · Inertia.js | React Native<br/>Expo · Flutter | Rust · Python<br/>Electron | Chatbots · Local models<br/>LLM-powered apps |
 
-</td>
-</tr>
-</table>
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GlensonAnsin&layout=compact&hide_border=true&bg_color=0f2027&title_color=68cdfe&text_color=c9d1d9&card_width=420" alt="Top languages" />
+
+<br/>
+
+<sub><i>"To take ambitious ideas and develop them into existence."</i></sub>
+
+</div>
 
 ---
 
@@ -69,81 +73,17 @@ I'm a **full-stack developer** who builds web, mobile and desktop apps, from the
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💡 [Lumina](https://github.com/GlensonAnsin/lumina)
-A production-grade monolithic starter kit with **Express, React, Vite and Inertia.js**.
-
-`TypeScript` `Express` `React` `Inertia`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 [Drift Browser](https://github.com/GlensonAnsin/drift-browser)
-A desktop browser built with **Electron, React and Vite**.
-
-`TypeScript` `Electron` `React`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🚗 [Auto AIDER](https://github.com/GlensonAnsin/auto-aider-app)
-Smart car diagnostic app using **OBD-II**, with an auto repair shop locator. It includes an [admin panel](https://github.com/GlensonAnsin/auto-aider-admin) and an [Express API](https://github.com/GlensonAnsin/auto-aider-backend).
-
-`React Native` `Expo` `Firebase` `PostgreSQL`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎓 [USTP GPA Calculator](https://github.com/GlensonAnsin/ustp-gpa-calculator)
-A GPA calculator for USTP students, based on the 2023 student handbook.
-
-`React` `Zustand` `Tailwind`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎮 [Ghostly Gamers](https://github.com/GlensonAnsin/ghostlygamers)
-A website for finding games to play across platforms.
-
-`Next.js` `TypeScript`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎟️ [PHTix](https://github.com/GlensonAnsin/phtix)
-An event ticket booking app.
-
-`React Native` `Expo`
-
-</td>
-</tr>
-</table>
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=GlensonAnsin&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0f2027&title_color=68cdfe&icon_color=68cdfe&text_color=c9d1d9" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=GlensonAnsin&show_icons=true&hide_border=true&bg_color=0f2027&title_color=68cdfe&icon_color=68cdfe&text_color=c9d1d9" alt="GitHub stats" />
 <img height="180" src="https://streak-stats.demolab.com/?user=GlensonAnsin&hide_border=true&background=0f2027&ring=68cdfe&fire=68cdfe&currStreakLabel=68cdfe&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub streak" />
 
 <br/><br/>
 
 <img src="./profile-3d-contrib/profile-gitblock.svg" alt="3D contribution graph" />
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GlensonAnsin&bg_color=0f2027&color=68cdfe&line=68cdfe&point=ffffff&area=true&area_color=68cdfe&hide_border=true" alt="Activity graph" />
 
 </div>
 
