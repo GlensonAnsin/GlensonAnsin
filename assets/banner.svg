@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Glenson Ansin, full-stack developer">
+  <title>Glenson Ansin</title>
+  <defs>
+    <radialGradient id="bg" cx="22%" cy="50%" r="90%">
+      <stop offset="0" stop-color="#17222f"/>
+      <stop offset="1" stop-color="#0a0e13"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f9fc"/>
+      <stop offset="1" stop-color="#a5bad1"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5cb3ff"/>
+      <stop offset="1" stop-color="#c39cff"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#2e3a49" opacity=".55"/>
+    </pattern>
+    <clipPath id="card"><rect width="900" height="320" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    text { font-family: ui-monospace, 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+    .float  { animation: float 4.5s ease-in-out infinite; }
+    .shadow { animation: shadow 4.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .halo   { animation: halo 4.5s ease-in-out infinite; }
+    .eye    { animation: blink 5.5s infinite; transform-box: fill-box; transform-origin: center; }
+    .wisp   { animation: rise 6s ease-in infinite; opacity: 0; }
+    .live   { animation: pulse 1.8s ease-in-out infinite; }
+    .flick  { animation: flick 7s infinite; }
+    @keyframes float  { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-13px); } }
+    @keyframes shadow { 0%,100% { transform: scaleX(1); opacity: .35; } 50% { transform: scaleX(.78); opacity: .18; } }
+    @keyframes halo   { 0%,100% { opacity: .28; } 50% { opacity: .5; } }
+    @keyframes blink  { 0%,92%,100% { transform: scaleY(1); } 95% { transform: scaleY(.08); } }
+    @keyframes rise   { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: .7; } 100% { transform: translateY(-70px); opacity: 0; } }
+    @keyframes pulse  { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+    @keyframes flick  { 0%,100% { opacity: 1; } 46% { opacity: 1; } 48% { opacity: .55; } 50% { opacity: 1; } 52% { opacity: .7; } 54% { opacity: 1; } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="900" height="320" fill="url(#bg)"/>
+    <rect width="900" height="320" fill="url(#dots)"/>
+
+    <g>
+      <circle class="wisp" cx="95"  cy="260" r="3"   fill="#5cb3ff" style="animation-delay:0s"/>
+      <circle class="wisp" cx="140" cy="285" r="2"   fill="#c39cff" style="animation-delay:1.2s"/>
+      <circle class="wisp" cx="250" cy="270" r="2.5" fill="#5fd9a4" style="animation-delay:2.4s"/>
+      <circle class="wisp" cx="300" cy="250" r="2"   fill="#5cb3ff" style="animation-delay:3.4s"/>
+      <circle class="wisp" cx="60"  cy="200" r="2"   fill="#c39cff" style="animation-delay:4.4s"/>
+      <circle class="wisp" cx="330" cy="290" r="3"   fill="#5cb3ff" style="animation-delay:5.2s"/>
+    </g>
+
+    <g transform="translate(190 168)">
+      <ellipse class="shadow" cx="0" cy="112" rx="58" ry="8" fill="#000"/>
+      <g class="float">
+        <ellipse class="halo" cx="0" cy="-5" rx="85" ry="95" fill="#5cb3ff" filter="url(#blur)"/>
+        <path fill="url(#body)" d="M -60 20 C -60 -48 -34 -75 0 -75 C 34 -75 60 -48 60 20 L 60 62
+          c -6 16 -14 16 -20 0 c -6 -16 -14 -16 -20 0
+          c -6 16 -14 16 -20 0 c -6 -16 -14 -16 -20 0
+          c -6 16 -14 16 -20 0 c -6 -16 -14 -16 -20 0 Z"/>
+        <ellipse class="eye" cx="-21" cy="-14" rx="9" ry="13" fill="#0a0e13"/>
+        <ellipse class="eye" cx="21"  cy="-14" rx="9" ry="13" fill="#0a0e13"/>
+        <circle cx="-18" cy="-19" r="3" fill="#5cb3ff" opacity=".9"/>
+        <circle cx="24"  cy="-19" r="3" fill="#5cb3ff" opacity=".9"/>
+        <ellipse cx="0" cy="14" rx="6" ry="8" fill="#0a0e13"/>
+        <ellipse cx="-36" cy="6" rx="8" ry="5" fill="#ff7b8f" opacity=".35"/>
+        <ellipse cx="36"  cy="6" rx="8" ry="5" fill="#ff7b8f" opacity=".35"/>
+      </g>
+    </g>
+
+    <g class="flick">
+      <text x="372" y="96" font-size="15" fill="#67748a">// boo. hello, fellow mortal</text>
+      <text x="370" y="172" font-size="56" font-weight="800" fill="url(#name)">Glenson Ansin</text>
+      <text x="372" y="210" font-size="22" fill="#e6edf3">Full-Stack Developer</text>
+      <text x="372" y="238" font-size="15" fill="#96a3b3">haunting the web, mobile &amp; desktop.</text>
+    </g>
+
+    <rect x="372" y="256" width="214" height="30" rx="15" fill="#10161f" stroke="#2e3a49"/>
+    <circle class="live" cx="392" cy="271" r="4" fill="#5fd9a4"/>
+    <text x="406" y="276" font-size="13" fill="#e6edf3">open to opportunities</text>
+  </g>
+  <rect x=".5" y=".5" width="899" height="319" rx="18" fill="none" stroke="#212b38"/>
+</svg>

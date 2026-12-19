@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150" role="img" aria-label="Footer: no ghosts were harmed in the making of this profile">
+  <title>Thanks for visiting</title>
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5cb3ff" stop-opacity=".0"/>
+      <stop offset="1" stop-color="#5cb3ff" stop-opacity=".22"/>
+    </linearGradient>
+    <linearGradient id="fade2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c39cff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#c39cff" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f9fc"/>
+      <stop offset="1" stop-color="#a5bad1"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="900" height="150"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+    .w1 { animation: drift 14s linear infinite; }
+    .w2 { animation: drift 22s linear infinite reverse; }
+    .bob { animation: bob 3.8s ease-in-out infinite; }
+    .eye { animation: blink 5s infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-450px); } }
+    @keyframes bob   { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+    @keyframes blink { 0%,92%,100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <g class="w2">
+      <path fill="url(#fade2)" d="M 0 70 q 112.5 -34 225 0 t 225 0 t 225 0 t 225 0 t 225 0 t 225 0 V 150 H 0 Z"/>
+    </g>
+    <g class="w1">
+      <path fill="url(#fade)" d="M 0 92 q 112.5 -30 225 0 t 225 0 t 225 0 t 225 0 t 225 0 t 225 0 V 150 H 0 Z"/>
+    </g>
+  </g>
+
+  <g transform="translate(450 38)">
+    <g class="bob">
+      <path fill="url(#g)" d="M -16 6 C -16 -12 -9 -20 0 -20 C 9 -20 16 -12 16 6 L 16 16
+        c -2 5 -5 5 -8 0 c -2 -5 -5 -5 -8 0 c -2 5 -5 5 -8 0 c -2 -5 -5 -5 -8 0 Z"/>
+      <ellipse class="eye" cx="-5.5" cy="-4" rx="2.4" ry="3.4" fill="#0a0e13"/>
+      <ellipse class="eye" cx="5.5"  cy="-4" rx="2.4" ry="3.4" fill="#0a0e13"/>
+      <ellipse cx="0" cy="5" rx="2" ry="2.6" fill="#0a0e13"/>
+    </g>
+  </g>
+
+  <text x="450" y="100" text-anchor="middle" font-size="14" fill="#96a3b3">thanks for stopping by.</text>
+  <text x="450" y="122" text-anchor="middle" font-size="12" fill="#67748a">// no ghosts were harmed in the making of this profile</text>
+</svg>
