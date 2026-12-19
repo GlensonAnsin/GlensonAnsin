@@ -71,14 +71,6 @@
 
 <img src="https://streak-stats.demolab.com/?user=GlensonAnsin&hide_border=false&border_radius=12&stroke=212b38&background=10161f&ring=c39cff&fire=ff7b8f&currStreakLabel=c39cff&currStreakNum=e6edf3&sideLabels=96a3b3&sideNums=e6edf3&dates=67748a" alt="GitHub streak" />
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GlensonAnsin/GlensonAnsin/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GlensonAnsin/GlensonAnsin/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/GlensonAnsin/GlensonAnsin/output/github-snake-dark.svg" />
-</picture>
-
 </div>
 
 <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by. No ghosts were harmed in the making of this profile." />
