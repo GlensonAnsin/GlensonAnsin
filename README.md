@@ -13,7 +13,7 @@
 
 ## `About.tsx`
 
-<img src="./assets/ghost-card.svg" width="100%" alt="ghost.ts: Glenson Ansin, Full-Stack Developer in Cagayan de Oro, PH, open to opportunities" />
+<img src="./assets/about-card.svg" width="100%" alt="ghost.ts: Glenson Ansin, Full-Stack Developer in Cagayan de Oro, PH, open to opportunities" />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
